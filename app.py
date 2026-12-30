@@ -1057,4 +1057,4 @@ def api_update_single_mod():
         return jsonify({"success": False, "error": str(e)}), 500
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=8082, debug=False, threaded=True)
+    app.run(host="127.0.0.1", port=5055, debug=False, threaded=True)
